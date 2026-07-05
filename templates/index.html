@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diabetes Predictor</title>
+</head>
+
+<body>
+
+<h1>Diabetes Prediction</h1>
+
+<form action="/predict" method="POST">
+
+<input type="number" name="pregnancies" placeholder="Pregnancies" required><br><br>
+
+<input type="number" name="glucose" placeholder="Glucose" required><br><br>
+
+<input type="number" name="bloodpressure" placeholder="Blood Pressure" required><br><br>
+
+<input type="number" name="skinthickness" placeholder="Skin Thickness" required><br><br>
+
+<input type="number" name="insulin" placeholder="Insulin" required><br><br>
+
+<input type="number" step="0.1" name="bmi" placeholder="BMI" required><br><br>
+
+<input type="number" step="0.01" name="dpf" placeholder="Diabetes Pedigree Function" required><br><br>
+
+<input type="number" name="age" placeholder="Age" required><br><br>
+
+<input type="submit" value="Predict">
+
+</form>
+
+</body>
+</html>
